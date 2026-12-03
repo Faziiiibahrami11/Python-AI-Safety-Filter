@@ -62,7 +62,13 @@ This project uses predefined phrase matching. It is not a comprehensive AI moder
 ## Project Status
 
 Basic implementation and test cases.
+## Test Results
 
+All three test cases were executed successfully:
+
+- Abusive request detection: Passed
+- Unauthorized access detection: Passed
+- Safe educational request: Passed
 ## Author
 
 Faezeh Bahrami rad
