@@ -71,4 +71,4 @@ All three test cases were executed successfully:
 - Safe educational request: Passed
 ## Author
 
-Faezeh Bahrami rad
+Faezeh Bahrami Rad
